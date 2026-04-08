@@ -1,0 +1,22 @@
+{
+  "name": "agentbucks",
+  "version": "1.0.0",
+  "description": "Proof of concept: AI agents discover tasks, complete them, and receive micropayments",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "test-agent": "node test-agent.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "notes": {
+    "for-real-x402-payments": "When you're ready to go live, add these packages:",
+    "packages-to-add": [
+      "@x402/express   — protects your endpoints and handles the 402 payment handshake",
+      "@x402/node      — lets your server send/receive payments on Base blockchain",
+      "@coinbase/coinbase-sdk — needed to create a wallet and sign transactions"
+    ]
+  }
+}
